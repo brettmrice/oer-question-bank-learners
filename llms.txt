@@ -1,0 +1,25 @@
+# Laboratory Science OER — Learner Portal
+
+> Free Medical Laboratory Science (MLS) OER practice question bank and adaptive exam simulator for certification prep. CC0 public domain, no account needed.
+
+## Key Features
+
+- Self-paced practice quizzes across clinical laboratory science disciplines
+- Computerized Adaptive Testing (CAT) exam simulations
+- Detailed answer rationales and topic mastery statistics
+- Private browser-first storage with no account required
+- Optional course invite codes and cloud progress sync
+
+## Core Disciplines
+
+Hematology, Clinical Chemistry, Microbiology, Immunohematology, Urinalysis & Body Fluids, Immunology, Molecular Diagnostics, Laboratory Operations, and additional clinical laboratory science areas across 12 disciplines.
+
+## Related Portals
+
+- [Laboratory Science OER Home](https://mlsascp.prof/)
+- [Educator App](https://educators.mlsascp.prof/)
+
+## Source & License
+
+- [GitHub Repository](https://github.com/brettmrice/mls-oer-question-bank)
+- [CC0 1.0 Universal License](https://github.com/brettmrice/mls-oer-question-bank/blob/main/LICENSE)
