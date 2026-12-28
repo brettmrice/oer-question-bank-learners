@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://learners.mlsascp.prof/sitemap.xml
